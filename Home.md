@@ -1,4 +1,4 @@
-Programming
+## Programming
 The FPGA must be programmed with the bit stream provided on the Github page. To do so the “Lattice Diamond” software is needed. To run this software, a software license is needed. The license can be obtained online at [Lattice Diamond License](https://www.latticesemi.com/Support/Licensing) and is free of charge. 
 The “Lattice Diamond” software is the development environment for Lattice FPGAs. For programming the ADC board, the “Diamond Programmer” that comes with the “Lattice Diamond” installation is sufficient and can be started from the Windows start menu. 
 Once the programmer is started, the following window appears. If there is no project, that is already set up, the create a new project from JTAG scan must be selected.
